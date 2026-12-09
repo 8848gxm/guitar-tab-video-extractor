@@ -1,0 +1,33 @@
+{
+  "fps" : 10,
+  "frames" : 72,
+  "height" : 540,
+  "horizontalScrollPixels" : 1050,
+  "knownMeasures" : [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12"
+  ],
+  "knownTokens" : [
+    "0",
+    "3",
+    "5h7",
+    "7p5",
+    "\/",
+    "b",
+    "~"
+  ],
+  "notice" : "Local deterministic test fixture. No real song or platform stream.",
+  "pageJumpAtFrame" : 36,
+  "verticalScrollPixels" : 900,
+  "width" : 960
+}
